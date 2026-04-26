@@ -1,0 +1,8 @@
+torch
+pyyaml
+pillow
+numpy
+
+# Optional but recommended for future upgrades:
+# torchvision
+# pycocotools
